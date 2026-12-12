@@ -16,5 +16,3 @@ ALTER TABLE public.exam_participants ADD COLUMN IF NOT EXISTS "MonitoringCleared
 ALTER TABLE public.students ADD COLUMN IF NOT EXISTS "PlainPassword" TEXT DEFAULT '';
 ALTER TABLE public.classes ADD COLUMN IF NOT EXISTS "Major" TEXT DEFAULT '';
 -- Jalankan ulang fungsi cbt_get_public_settings dan cbt_rpc dari supabase_setup.sql untuk memperbarui RPC v5.0
-ALTER TABLE public.exams ADD COLUMN IF NOT EXISTS "ExcludedStudentIDs" TEXT DEFAULT '';
--- Jalankan ulang fungsi cbt_api dari supabase_setup.sql untuk memperbarui RPC v5.2
